@@ -1,0 +1,82 @@
+POLISETTI SRI SURYA CHANDRA MAHESH
+Email: polisettisurya16@gmail.com
+Phone: +91-8341701608
+Address: Hyderabad, 500070, Telangana
+LinkedIn: https://linkedin.com/in/surya-polisetti-77785b306
+GitHub: https://github.com/Suryapolisetti44
+
+=========================================
+OBJECTIVE
+=========================================
+B.Tech graduate in Artificial Intelligence and Machine Learning with a solid foundation in data analysis, problem-solving, and programming. Proficient in SQL and Python, with hands-on experience analyzing real-world datasets and generating actionable insights. Seeking an entry-level Analyst role to leverage data-driven thinking and support business decision-making.
+
+=========================================
+SKILLS & INTERESTS
+=========================================
+* Programming Languages: Java (Core Java), Python
+* Data Handling & Libraries: NumPy, Pandas (basic), Data Analysis, Data Cleaning
+* Frontend Technologies: HTML, CSS
+* Databases: SQL (Joins, Queries, Basic Optimization)
+* Core Skills: Analytical Thinking, Problem Solving, Communication
+* Other Skills: MS Word, Microsoft Excel (Pivot Tables, VLOOKUP, Data Cleaning, Data Analysis)
+
+=========================================
+CERTIFICATIONS
+=========================================
+* ServiceNow, Certified System Administrator (CSA) - Active | Latest Delta Completed
+* ServiceNow, Certified Application Developer (CAD) - Active | Latest Delta Completed
+* Oracle Academy, Java Programming
+* Smart Bridge - Internship Certification (Completed July 2025)
+
+=========================================
+PROJECTS
+=========================================
+1. Advanced Deepfake Detection System
+   - Built a multi-modal deepfake detection system for image, audio, video, and text using AI/ML techniques.
+   - Implemented CNN, Random Forest, and Transformer models for media classification.
+   - Performed preprocessing, feature extraction, and model evaluation using Python.
+   - Developed a Flask-based web interface for real-time detection.
+   - Analyzed large datasets to derive meaningful insights and improve accuracy.
+
+2. Object Detection System using YOLOv8
+   - Developed a real-time Object Detection System using YOLOv8 and Python.
+   - Trained and fine-tuned a custom object detection model using transfer learning.
+   - Performed image preprocessing, data augmentation, and dataset annotation.
+   - Integrated OpenCV for real-time image and video detection.
+   - Optimized inference speed and detection accuracy for deployment-ready performance.
+
+3. Aadhaar End-to-End Management System (Core Java Project)
+   - Developed a Core Java-based Aadhaar Management System to handle end-to-end processes such as user registration, Aadhaar application, verification, approval, and status tracking.
+   - Implemented CRUD operations (Create, Read, Update, Delete) for citizen records using JDBC and SQL database.
+   - Designed backend logic using OOP principles (Encapsulation, Inheritance, Polymorphism) for modular and maintainable code.
+   - Built validation mechanisms for user details (Name, DOB, Mobile, Address) to ensure data accuracy.
+   - Improved understanding of dataflow, system logic, and decision-making processes.
+
+=========================================
+ANALYTICAL EXPERIENCE
+=========================================
+* Worked with structured datasets using Python and SQL for data cleaning and analysis.
+* Identified patterns and trends to support logical decision-making.
+* Used Excel and Google Sheets for reporting and data handling.
+
+=========================================
+ACHIEVEMENTS
+=========================================
+* 2nd Prize Winner, Southern Indian Science Fair 2020: Developed innovative, easy-to-use agricultural tools that improved efficiency and productivity in farming.
+* INSPIRE MANAK 2020 State level Participant.
+* IRIS National level Science fair 2020 Participant.
+
+=========================================
+EDUCATION
+=========================================
+* Bonam Venkata Chalamayya Engineering College
+  Bachelors of Engineering in AI & ML (Sep 2022 - Apr 2026)
+  CGPA: 7.88/10.00
+  
+* Vidyanidhi Junior College, Amalapuram
+  Intermediate Education (MPC Stream) (June 2020 - May 2022)
+  Percentage: 68/100
+  
+* Z.P. High School, Challapalli
+  Secondary School Education (10th Standard) (June 2019 - Apr 2020)
+  CGPA: 8.9/10.00

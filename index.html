@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Polisetti Sri Surya Chandra Mahesh - B.Tech in AI & ML, Certified ServiceNow CSA/CAD, and Software Developer. Explore my projects, certifications, and skills.">
+    <meta name="keywords" content="Polisetti Sri Surya Chandra Mahesh, ServiceNow CSA, ServiceNow CAD, Software Developer Portfolio, AI & ML Graduate, Java Developer, Deepfake Detection, Aadhaar Management System">
+    <meta name="author" content="Polisetti Sri Surya Chandra Mahesh">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Polisetti Sri Surya Chandra Mahesh | Portfolio">
+    <meta property="og:description" content="Portfolio of Polisetti Sri Surya Chandra Mahesh. Software Developer & ServiceNow Certified Application Developer (CAD/CSA).">
+    
+    <title>Polisetti Sri Surya Chandra Mahesh | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Background Decoration -->
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    <div class="blob-bg blob-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="logo-accent">&lt;</span>Mahesh<span class="logo-accent">.dev /&gt;</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#certifications" class="nav__link">Certifications</a></li>
+                    <li class="nav__item"><a href="#education" class="nav__link">Education</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+            
+            <div class="nav__btns">
+                <!-- Theme toggle (Dynamic ready) -->
+                <button class="theme-button" id="theme-button" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        
+        <!-- Hero Section -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__content">
+                    <div class="home__subtitle-wrapper">
+                        <span class="home__subtitle">Welcome to my space</span>
+                        <div class="badge-tech">Active Learner</div>
+                    </div>
+                    <h1 class="home__title">
+                        Hi, I'm <br><span class="highlight-text">P. S. S. Chandra Mahesh</span>
+                    </h1>
+                    <h2 class="home__role-wrapper">
+                        I'm a <span class="home__role" id="typing-text"></span><span class="typed-cursor">|</span>
+                    </h2>
+                    <p class="home__description">
+                        B.Tech graduate in Artificial Intelligence and Machine Learning. ServiceNow Certified System Administrator (CSA) & Certified Application Developer (CAD). Passionate about turning complex data into actionable insights and building robust web and cloud workflows.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#contact" class="btn btn--primary">
+                            <span class="btn__text">Contact Me</span>
+                            <i class="fa-solid fa-paper-plane btn__icon"></i>
+                        </a>
+                        <a href="resume.txt" class="btn btn--secondary" download="Polisetti_Mahesh_Resume.txt">
+                            <span class="btn__text">Download Resume</span>
+                            <i class="fa-solid fa-download btn__icon"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="home__img-container">
+                    <div class="home__blob">
+                        <div class="home__blob-inner">
+                            <div class="home__profile-placeholder">
+                                <i class="fa-solid fa-code-branch home__profile-icon"></i>
+                                <span class="home__profile-sub">AI/ML & ServiceNow</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="home__scroll">
+                <a href="#about" class="home__scroll-button">
+                    <i class="fa-solid fa-mouse home__scroll-mouse"></i>
+                    <span class="home__scroll-text">Scroll Down</span>
+                    <i class="fa-solid fa-arrow-down home__scroll-arrow"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about section" id="about">
+            <h2 class="section__title" data-heading="My Intro">About Me</h2>
+            <div class="about__container container grid">
+                <div class="about__details">
+                    <h3 class="about__subtitle">Career Objective</h3>
+                    <p class="about__text">
+                        B.Tech graduate in Artificial Intelligence and Machine Learning with a solid foundation in data analysis, problem-solving, and programming. Proficient in SQL and Python, with hands-on experience analyzing real-world datasets and generating actionable insights. Seeking an entry-level Analyst role to leverage data-driven thinking and support business decision-making.
+                    </p>
+                    
+                    <div class="about__strengths-container">
+                        <h3 class="about__subtitle">My Core Strengths</h3>
+                        <div class="about__strengths">
+                            <div class="strength-card">
+                                <div class="strength-card__icon"><i class="fa-solid fa-brain"></i></div>
+                                <h4 class="strength-card__title">Analytical Thinking</h4>
+                                <p class="strength-card__desc">Aptitude for breaking down complex systems, finding patterns, and diagnosing logical anomalies.</p>
+                            </div>
+                            <div class="strength-card">
+                                <div class="strength-card__icon"><i class="fa-solid fa-lightbulb"></i></div>
+                                <h4 class="strength-card__title">Problem Solving</h4>
+                                <p class="strength-card__desc">Applying algorithmic solutions, debugging code bases, and structural application analysis.</p>
+                            </div>
+                            <div class="strength-card">
+                                <div class="strength-card__icon"><i class="fa-solid fa-comments"></i></div>
+                                <h4 class="strength-card__title">Communication</h4>
+                                <p class="strength-card__desc">Translating technical complexities into clear insights and collaborating across multi-disciplinary tasks.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <h2 class="section__title" data-heading="What I Know">My Skills</h2>
+            <div class="skills__container container grid">
+                
+                <!-- Programming & Database -->
+                <div class="skills__content card-glass">
+                    <h3 class="skills__title">
+                        <i class="fa-solid fa-code skills__icon-title"></i>
+                        Programming & Databases
+                    </h3>
+                    <div class="skills__badges">
+                        <span class="skills__badge"><i class="fa-brands fa-java"></i> Core Java</span>
+                        <span class="skills__badge"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="skills__badge"><i class="fa-solid fa-database"></i> SQL (Queries, Joins, Optimization)</span>
+                    </div>
+                </div>
+
+                <!-- Data & AI/ML -->
+                <div class="skills__content card-glass">
+                    <h3 class="skills__title">
+                        <i class="fa-solid fa-chart-line skills__icon-title"></i>
+                        Data & AI/ML
+                    </h3>
+                    <div class="skills__badges">
+                        <span class="skills__badge"><i class="fa-solid fa-chart-simple"></i> Data Analysis</span>
+                        <span class="skills__badge"><i class="fa-solid fa-broom"></i> Data Cleaning</span>
+                        <span class="skills__badge"><i class="fa-solid fa-calculator"></i> NumPy</span>
+                        <span class="skills__badge"><i class="fa-solid fa-cubes"></i> Pandas (Basic)</span>
+                    </div>
+                </div>
+
+                <!-- Web Technologies -->
+                <div class="skills__content card-glass">
+                    <h3 class="skills__title">
+                        <i class="fa-solid fa-laptop-code skills__icon-title"></i>
+                        Frontend & Web
+                    </h3>
+                    <div class="skills__badges">
+                        <span class="skills__badge"><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span class="skills__badge"><i class="fa-brands fa-css3-alt"></i> CSS3 / Responsive Styling</span>
+                    </div>
+                </div>
+
+                <!-- Core & Other Skills -->
+                <div class="skills__content card-glass">
+                    <h3 class="skills__title">
+                        <i class="fa-solid fa-screwdriver-wrench skills__icon-title"></i>
+                        Core & Other Skills
+                    </h3>
+                    <div class="skills__badges">
+                        <span class="skills__badge"><i class="fa-solid fa-brain"></i> Analytical Thinking</span>
+                        <span class="skills__badge"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+                        <span class="skills__badge"><i class="fa-solid fa-comments"></i> Communication</span>
+                        <span class="skills__badge"><i class="fa-regular fa-file-excel"></i> MS Excel (Pivot, VLOOKUP)</span>
+                        <span class="skills__badge"><i class="fa-regular fa-file-word"></i> MS Word</span>
+                        <span class="skills__badge"><i class="fa-solid fa-cloud-bolt"></i> ServiceNow (CSA & CAD)</span>
+                        <span class="skills__badge"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <h2 class="section__title" data-heading="My Work">Projects</h2>
+            <div class="projects__container container grid">
+                
+                <!-- Project 1 -->
+                <div class="project__card card-glass">
+                    <div class="project__image-placeholder">
+                        <i class="fa-solid fa-shield-halved project__icon"></i>
+                        <span class="project__tech-main">Deep Learning</span>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Advanced Deepfake Detection System</h3>
+                        <div class="project__tags">
+                            <span class="tag-pill">Python</span>
+                            <span class="tag-pill">Flask</span>
+                            <span class="tag-pill">CNN</span>
+                            <span class="tag-pill">Transformers</span>
+                            <span class="tag-pill">Random Forest</span>
+                        </div>
+                        <p class="project__description">
+                            Built a multi-modal deepfake detection system for image, audio, video, and text using state-of-the-art AI/ML techniques. Developed a Flask-based web interface for real-time media classification.
+                        </p>
+                        <ul class="project__contributions">
+                            <li>Implemented neural networks and classifiers for media classification.</li>
+                            <li>Performed preprocessing, feature extraction, and model evaluation using Python.</li>
+                            <li>Analyzed large datasets to derive meaningful insights and improve accuracy.</li>
+                        </ul>
+                        <div class="project__footer-links">
+                            <span class="project__role"><i class="fa-solid fa-user-ninja"></i> Role: Lead ML & Web Dev</span>
+                            <div class="project__links">
+                                <a href="https://github.com/Suryapolisetti44" target="_blank" class="project__link" aria-label="GitHub Repo">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Project Live Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project__card card-glass">
+                    <div class="project__image-placeholder">
+                        <i class="fa-solid fa-crosshairs project__icon"></i>
+                        <span class="project__tech-main">Computer Vision</span>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Object Detection System using YOLOv8</h3>
+                        <div class="project__tags">
+                            <span class="tag-pill">Python</span>
+                            <span class="tag-pill">YOLOv8</span>
+                            <span class="tag-pill">OpenCV</span>
+                            <span class="tag-pill">Transfer Learning</span>
+                        </div>
+                        <p class="project__description">
+                            Developed a real-time Object Detection System using YOLOv8 and Python. Trained and fine-tuned a custom object detection model for deployment-ready performance.
+                        </p>
+                        <ul class="project__contributions">
+                            <li>Trained and fine-tuned a custom object detection model using transfer learning.</li>
+                            <li>Performed image preprocessing, data augmentation, and dataset annotation.</li>
+                            <li>Integrated OpenCV for real-time image and video detection and optimized inference speed.</li>
+                        </ul>
+                        <div class="project__footer-links">
+                            <span class="project__role"><i class="fa-solid fa-user-ninja"></i> Role: CV & ML Developer</span>
+                            <div class="project__links">
+                                <a href="https://github.com/Suryapolisetti44" target="_blank" class="project__link" aria-label="GitHub Repo">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Project Live Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project__card card-glass">
+                    <div class="project__image-placeholder">
+                        <i class="fa-solid fa-id-card project__icon"></i>
+                        <span class="project__tech-main">Core Java & Database</span>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Aadhaar End-to-End Management System</h3>
+                        <div class="project__tags">
+                            <span class="tag-pill">Core Java</span>
+                            <span class="tag-pill">JDBC</span>
+                            <span class="tag-pill">SQL</span>
+                            <span class="tag-pill">OOP</span>
+                        </div>
+                        <p class="project__description">
+                            Developed a Core Java-based Aadhaar Management System handling user registration, applications, backend verification, approvals, and citizen status tracking.
+                        </p>
+                        <ul class="project__contributions">
+                            <li>Implemented CRUD operations for citizen records using JDBC and SQL databases.</li>
+                            <li>Designed logic using OOP principles (Encapsulation, Inheritance, Polymorphism).</li>
+                            <li>Built validation mechanisms for user details (Name, DOB, Mobile, Address).</li>
+                        </ul>
+                        <div class="project__footer-links">
+                            <span class="project__role"><i class="fa-solid fa-user-ninja"></i> Role: Backend Java Developer</span>
+                            <div class="project__links">
+                                <a href="https://github.com/Suryapolisetti44" target="_blank" class="project__link" aria-label="GitHub Repo">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="#" class="project__link" aria-label="Project Live Demo">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="certifications section" id="certifications">
+            <h2 class="section__title" data-heading="Validations">Certifications</h2>
+            <div class="certifications__container container grid">
+                
+                <!-- ServiceNow CAD -->
+                <div class="cert__card card-glass cert__card--featured">
+                    <div class="cert__badge-highlight">Flagship</div>
+                    <div class="cert__header">
+                        <div class="cert__icon"><i class="fa-solid fa-cloud-bolt"></i></div>
+                        <div>
+                            <h3 class="cert__title">Certified Application Developer (CAD)</h3>
+                            <p class="cert__issuer">ServiceNow</p>
+                        </div>
+                    </div>
+                    <p class="cert__details">Active certification validation. Proficient in scoping applications, designing database schemas, scripting client-side/server-side logic, and constructing integration endpoints on the ServiceNow platform.</p>
+                    <div class="cert__footer">
+                        <span class="cert__status"><i class="fa-solid fa-circle-check"></i> Latest Delta Completed</span>
+                        <a href="https://nowlearning.servicenow.com/" target="_blank" class="cert__link-btn">Verify <i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- ServiceNow CSA -->
+                <div class="cert__card card-glass cert__card--featured">
+                    <div class="cert__badge-highlight">Flagship</div>
+                    <div class="cert__header">
+                        <div class="cert__icon"><i class="fa-solid fa-server"></i></div>
+                        <div>
+                            <h3 class="cert__title">Certified System Administrator (CSA)</h3>
+                            <p class="cert__issuer">ServiceNow</p>
+                        </div>
+                    </div>
+                    <p class="cert__details">Active certification validation. Expert competence in configuring and managing the ServiceNow platform, implementing user roles, configuring security ACLs, establishing workflows, and designing service catalogs.</p>
+                    <div class="cert__footer">
+                        <span class="cert__status"><i class="fa-solid fa-circle-check"></i> Latest Delta Completed</span>
+                        <a href="https://nowlearning.servicenow.com/" target="_blank" class="cert__link-btn">Verify <i class="fa-solid fa-up-right-from-square"></i></a>
+                    </div>
+                </div>
+
+                <!-- Java Programming -->
+                <div class="cert__card card-glass">
+                    <div class="cert__header">
+                        <div class="cert__icon"><i class="fa-brands fa-java"></i></div>
+                        <div>
+                            <h3 class="cert__title">Java Programming</h3>
+                            <p class="cert__issuer">Oracle Academy</p>
+                        </div>
+                    </div>
+                    <p class="cert__details">Validated training in Object-Oriented Programming principles, exception handling, data structures, and foundational algorithms in Java.</p>
+                    <div class="cert__footer">
+                        <span class="cert__status"><i class="fa-solid fa-circle-check"></i> Credential Earned</span>
+                    </div>
+                </div>
+
+                <!-- Smart Bridge Internship -->
+                <div class="cert__card card-glass">
+                    <div class="cert__header">
+                        <div class="cert__icon"><i class="fa-solid fa-building-user"></i></div>
+                        <div>
+                            <h3 class="cert__title">Internship Certification</h3>
+                            <p class="cert__issuer">Smart Bridge</p>
+                        </div>
+                    </div>
+                    <p class="cert__details">Hands-on corporate simulation training. Focused on software development life cycles, dynamic workflow automation, and collaborative dev operations.</p>
+                    <div class="cert__footer">
+                        <span class="cert__status"><i class="fa-solid fa-calendar-days"></i> Completed Jul 2025</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Experience & Achievements Timeline -->
+        <section class="experience section" id="experience">
+            <h2 class="section__title" data-heading="My Journey">Experience & Achievements</h2>
+            <div class="experience__container container grid">
+                
+                <!-- Analytical Experience -->
+                <div class="exp__group">
+                    <h3 class="exp__header"><i class="fa-solid fa-chart-pie"></i> Analytical Experience</h3>
+                    <div class="exp__timeline">
+                        <div class="timeline__item">
+                            <div class="timeline__marker"></div>
+                            <div class="timeline__content card-glass">
+                                <h4 class="timeline__title">Data Analysis & Exploration</h4>
+                                <span class="timeline__date">Continuous Practice</span>
+                                <p class="timeline__text">Worked extensively with structured datasets using Python and SQL for rigorous data cleaning, filtering, and normalization. Extracted key statistics and trends to support logical, data-backed decision-making.</p>
+                            </div>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__marker"></div>
+                            <div class="timeline__content card-glass">
+                                <h4 class="timeline__title">Reporting & Dashboards</h4>
+                                <span class="timeline__date">Academic & Projects</span>
+                                <p class="timeline__text">Leveraged Microsoft Excel and Google Sheets to handle large datasets. Created dynamic reports using advanced features such as Pivot Tables, VLOOKUP, data modeling, and conditional formatting.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements -->
+                <div class="exp__group">
+                    <h3 class="exp__header"><i class="fa-solid fa-trophy"></i> Key Achievements</h3>
+                    <div class="exp__timeline">
+                        <div class="timeline__item">
+                            <div class="timeline__marker timeline__marker--award"></div>
+                            <div class="timeline__content card-glass">
+                                <h4 class="timeline__title">2nd Prize - Southern Indian Science Fair 2020</h4>
+                                <span class="timeline__date">Winner</span>
+                                <p class="timeline__text">Conceived and developed innovative, low-cost, easy-to-use agricultural tools designed to improve overall productivity and efficiency in daily farming workloads.</p>
+                            </div>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__marker timeline__marker--award"></div>
+                            <div class="timeline__content card-glass">
+                                <h4 class="timeline__title">INSPIRE MANAK State Level Participant</h4>
+                                <span class="timeline__date">2020</span>
+                                <p class="timeline__text">Nominated and participated in the state-level innovation forum for science-based research models solving local challenges.</p>
+                            </div>
+                        </div>
+                        <div class="timeline__item">
+                            <div class="timeline__marker timeline__marker--award"></div>
+                            <div class="timeline__content card-glass">
+                                <h4 class="timeline__title">IRIS National Level Science Fair Participant</h4>
+                                <span class="timeline__date">2020</span>
+                                <p class="timeline__text">Selected as a national level finalist, showcasing practical scientific design tools and presenting to panels of expert judges.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education section" id="education">
+            <h2 class="section__title" data-heading="Academic History">Education</h2>
+            <div class="education__container container">
+                <div class="education__timeline">
+                    
+                    <!-- B.Tech -->
+                    <div class="edu__item">
+                        <div class="edu__marker"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="edu__content card-glass">
+                            <div class="edu__header">
+                                <div>
+                                    <h3 class="edu__title">Bachelors of Engineering in AI & ML</h3>
+                                    <p class="edu__sub">Bonam Venkata Chalamayya Engineering College</p>
+                                </div>
+                                <div class="edu__score">CGPA: 7.88/10</div>
+                            </div>
+                            <span class="edu__date">September 2022 - April 2026</span>
+                            <p class="edu__desc">Specialization in Artificial Intelligence models, Machine Learning pipelines, statistical analysis, system logic, and neural networks.</p>
+                        </div>
+                    </div>
+
+                    <!-- Intermediate -->
+                    <div class="edu__item">
+                        <div class="edu__marker"><i class="fa-solid fa-school"></i></div>
+                        <div class="edu__content card-glass">
+                            <div class="edu__header">
+                                <div>
+                                    <h3 class="edu__title">Intermediate Education (MPC Stream)</h3>
+                                    <p class="edu__sub">Vidyanidhi Junior College, Amalapuram</p>
+                                </div>
+                                <div class="edu__score">68.0%</div>
+                            </div>
+                            <span class="edu__date">June 2020 - May 2022</span>
+                            <p class="edu__desc">Completed advanced coursework in Mathematics, Physics, and Chemistry (MPC stream).</p>
+                        </div>
+                    </div>
+
+                    <!-- 10th -->
+                    <div class="edu__item">
+                        <div class="edu__marker"><i class="fa-solid fa-book"></i></div>
+                        <div class="edu__content card-glass">
+                            <div class="edu__header">
+                                <div>
+                                    <h3 class="edu__title">Secondary School Education (10th)</h3>
+                                    <p class="edu__sub">Z.P. High School, Challapalli</p>
+                                </div>
+                                <div class="edu__score">CGPA: 8.9/10</div>
+                            </div>
+                            <span class="edu__date">June 2019 - April 2020</span>
+                            <p class="edu__desc">Completed general secondary education with top scores in scientific projects.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <h2 class="section__title" data-heading="Get In Touch">Contact Me</h2>
+            
+            <div class="contact__container container grid">
+                <!-- Info cards -->
+                <div class="contact__info">
+                    <div class="contact__card card-glass">
+                        <i class="fa-solid fa-envelope contact__card-icon"></i>
+                        <h3 class="contact__card-title">Email</h3>
+                        <span class="contact__card-data">polisettisurya16@gmail.com</span>
+                        <a href="mailto:polisettisurya16@gmail.com" class="contact__button">Write me <i class="fa-solid fa-arrow-right contact__button-icon"></i></a>
+                    </div>
+                    
+                    <div class="contact__card card-glass">
+                        <i class="fa-solid fa-phone contact__card-icon"></i>
+                        <h3 class="contact__card-title">Phone / WhatsApp</h3>
+                        <span class="contact__card-data">+91 83417 01608</span>
+                        <a href="tel:+918341701608" class="contact__button">Call me <i class="fa-solid fa-arrow-right contact__button-icon"></i></a>
+                    </div>
+
+                    <div class="contact__card card-glass">
+                        <i class="fa-solid fa-location-dot contact__card-icon"></i>
+                        <h3 class="contact__card-title">Location</h3>
+                        <span class="contact__card-data">Hyderabad, 500070, Telangana</span>
+                        <a href="https://maps.google.com" target="_blank" class="contact__button">View Map <i class="fa-solid fa-arrow-right contact__button-icon"></i></a>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact__form-container card-glass">
+                    <form action="" class="contact__form" id="contact-form">
+                        <div class="contact__inputs">
+                            <div class="contact__content">
+                                <label for="form-name" class="contact__label">Name</label>
+                                <input type="text" id="form-name" class="contact__input" required>
+                            </div>
+                            <div class="contact__content">
+                                <label for="form-email" class="contact__label">Email</label>
+                                <input type="email" id="form-email" class="contact__input" required>
+                            </div>
+                        </div>
+                        <div class="contact__content">
+                            <label for="form-subject" class="contact__label">Subject</label>
+                            <input type="text" id="form-subject" class="contact__input" required>
+                        </div>
+                        <div class="contact__content">
+                            <label for="form-message" class="contact__label">Message</label>
+                            <textarea id="form-message" cols="0" rows="5" class="contact__input contact__input-area" required></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="btn btn--primary">
+                                <span class="btn__text">Send Message</span>
+                                <i class="fa-solid fa-paper-plane btn__icon"></i>
+                            </button>
+                        </div>
+                        <p class="contact__message" id="contact-response"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Polisetti Sri Surya Chandra Mahesh</h1>
+            <p class="footer__subtitle">Software Developer | ServiceNow CSA & CAD</p>
+            
+            <ul class="footer__links">
+                <li><a href="#about" class="footer__link">About</a></li>
+                <li><a href="#skills" class="footer__link">Skills</a></li>
+                <li><a href="#projects" class="footer__link">Projects</a></li>
+                <li><a href="#certifications" class="footer__link">Certifications</a></li>
+            </ul>
+
+            <div class="footer__socials">
+                <a href="https://linkedin.com/in/surya-polisetti-77785b306" target="_blank" class="footer__social" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/Suryapolisetti44" target="_blank" class="footer__social" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="mailto:polisettisurya16@gmail.com" class="footer__social" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+
+            <p class="footer__copy">&#169; 2026 Polisetti Sri Surya Chandra Mahesh. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Up button -->
+    <a href="#" class="scrollup" id="scroll-up" aria-label="Scroll to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
